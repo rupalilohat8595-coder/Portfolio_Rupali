@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rupali Lohat, Graphic Designer · Filmmaker · Content Creator</title>
+  <meta name="description" content="Portfolio of Rupali Lohat, Graphic Designer, Filmmaker and Content Creator. Brand identity, motion, UI/UX, websites and graphic design." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__pill">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mark"><img src="assets/logo.png" alt="Rupali Lohat logo" /></span>
+        <span class="nav__logo-text">Rupali<span class="dot-accent">.</span></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link is-active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__right">
+        <button class="nav__theme" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="bi bi-moon-stars"></i>
+        </button>
+        <a href="#contact" class="nav__cta">Let's Talk</a>
+        <button class="nav__burger" id="burger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+    <div class="hero__grid-bg"></div>
+
+    <div class="hero__badge-top">
+      <i class="bi bi-award-fill"></i> Multidisciplinary Creative Designer
+    </div>
+
+    <h1 class="hero__title">
+      I'm <span class="accent">Rupali Lohat</span><span class="hero__leaf"><i class="bi bi-stars"></i></span>
+    </h1>
+    <p class="hero__role">Graphic Designer · Filmmaker · Content Creator</p>
+
+    <div class="hero__stage">
+      <!-- Left column -->
+      <div class="hero__side hero__side--left">
+        <p class="hero__follow-label">Follow Me On</p>
+        <div class="hero__socials">
+          <a href="https://www.instagram.com/rupali_lohat/?locale=fr_CA&hl=el" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/rupali-lohat-0b0694242/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.youtube.com/@Rupali_Lohat" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.imdb.com/name/nm13742709/" target="_blank" rel="noopener" aria-label="IMDb"><i class="bi bi-film"></i></a>
+        </div>
+
+        <div class="hero__reviews">
+          <div class="hero__avatars">
+            <span class="av av--1"><i class="bi bi-camera-reels"></i></span>
+            <span class="av av--2"><i class="bi bi-brush"></i></span>
+            <span class="av av--3"><i class="bi bi-palette"></i></span>
+            <span class="av av--4"><i class="bi bi-vector-pen"></i></span>
+          </div>
+          <p class="hero__reviews-num">2+ Years <span>of Creative Work</span></p>
+          <p class="hero__reviews-sub">Design · Motion · Story</p>
+        </div>
+      </div>
+
+      <!-- Center photo -->
+      <div class="hero__photo">
+        <div class="hero__photo-blob"></div>
+        <img src="assets/rupali.png" alt="Rupali Lohat" class="hero__photo-img" />
+      </div>
+
+      <!-- Right column -->
+      <div class="hero__side hero__side--right">
+        <div class="hero__quote">
+          <i class="bi bi-quote"></i>
+          <p>Blending a designer's eye with a filmmaker's instinct for rhythm &amp; emotion.</p>
+        </div>
+
+        <div class="hero__tags">
+          <span class="htag htag--dark">Brand Identity</span>
+          <span class="htag htag--accent">Film &amp; Motion</span>
+          <span class="htag htag--dark">UI / UX</span>
+          <span class="htag htag--accent">3D &amp; VFX</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__cta">
+      <a href="#projects" class="btn btn--primary">View Portfolio <i class="bi bi-arrow-right"></i></a>
+      <a href="assets/resume.pdf" class="btn btn--ghost" data-resume>Resume <i class="bi bi-file-earmark-text"></i></a>
+      <a href="#contact" class="btn btn--ghost">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about">
+    <div class="about__grid">
+      <div class="about__photo-wrap">
+        <div class="about__photo-card">
+          <img src="assets/profile.jpeg" alt="Rupali Lohat" />
+          <span class="about__photo-badge"><i class="bi bi-camera-reels-fill"></i> Rlense Studio</span>
+        </div>
+      </div>
+
+      <div class="about__text">
+        <p class="section__eyebrow"><span class="eb-dots"></span> About Me</p>
+        <h2 class="about__name">
+          Hi, I'm <span class="accent">Rupali Lohat</span>
+        </h2>
+        <p class="about__bio">
+          I'm a multidisciplinary creative working at the intersection of design and motion.
+          From building brand identities and editorial layouts, to directing short films,
+          editing kinetic typography, and crafting product stories, I love giving ideas
+          a visual life. My work blends a designer's eye with a filmmaker's instinct for rhythm and emotion.
+        </p>
+        <ul class="about__meta">
+          <li><i class="bi bi-geo-alt-fill"></i> Based in Toronto, Canada</li>
+          <li><i class="bi bi-camera-video-fill"></i> Filmmaker &amp; Editor</li>
+          <li><i class="bi bi-palette-fill"></i> Brand &amp; Visual Designer</li>
+        </ul>
+        <div class="about__cta">
+          <a href="assets/resume.pdf" class="btn btn--primary" data-resume>View Resume <i class="bi bi-file-earmark-text"></i></a>
+          <a href="#contact" class="btn btn--ghost">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="projects">
+    <div class="section__head">
+      <p class="section__eyebrow"><span class="eb-dots"></span> My Portfolio</p>
+      <h2 class="section__title">Let's Have a <span class="accent">Look</span><br/>at My Work</h2>
+      <p class="section__lead">A curated set across brand identity, motion, UI/UX, websites and graphic design.</p>
+    </div>
+
+    <!-- BRAND GUIDELINES -->
+    <div class="cat">
+      <div class="cat__head">
+        <span class="cat__num">01</span>
+        <div>
+          <h3 class="cat__title">Brand Guidelines</h3>
+          <p class="cat__desc">Identity systems, logos, typography, color, voice and brand worlds.</p>
+        </div>
+      </div>
+      <div class="cat__grid">
+        <article class="card" data-type="pdf" data-src="assets/brandguidelines_bever.pdf" data-title="Bever, Boxing Equipment Brand">
+          <div class="card__thumb" data-thumb-pdf="assets/brandguidelines_bever.pdf"><i class="bi bi-trophy-fill"></i><span class="card__tag">Brand</span></div>
+          <div class="card__body">
+            <h4>Bever</h4>
+            <p>Identity system for a premium boxing equipment brand, built around strength, grit and precision.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="pdf" data-src="assets/final_ui_ux.pdf" data-title="Naturcycle, Skincare Brand World">
+          <div class="card__thumb" data-thumb-pdf="assets/final_ui_ux.pdf"><i class="bi bi-flower2"></i><span class="card__tag">Brand</span></div>
+          <div class="card__body">
+            <h4>Naturcycle</h4>
+            <p>Brand world for a clean, botanical skincare line, research, IA and visual system.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="pdf" data-src="assets/PITCH.pdf" data-title="Chevrolet, Camping Strategy Pitch">
+          <div class="card__thumb" data-thumb-pdf="assets/PITCH.pdf"><i class="bi bi-truck-front-fill"></i><span class="card__tag">Strategy</span></div>
+          <div class="card__body">
+            <h4>Chevrolet · Camping</h4>
+            <p>Promotional strategy pitch positioning Chevrolet for the outdoor and camping lifestyle audience.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="pdf" data-src="assets/Rlense_brand identity.pdf" data-title="Rlense, Personal Brand">
+          <div class="card__thumb" data-thumb-pdf="assets/Rlense_brand identity.pdf"><i class="bi bi-aperture"></i><span class="card__tag">Brand</span></div>
+          <div class="card__body">
+            <h4>Rlense</h4>
+            <p>My personal brand for photography, videography and cinematography, identity, mark and applications.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- VIDEOS & MOTION -->
+    <div class="cat">
+      <div class="cat__head">
+        <span class="cat__num">02</span>
+        <div>
+          <h3 class="cat__title">Videos &amp; Motion</h3>
+          <p class="cat__desc">Edits, VFX, kinetic typography, brand spots and reels, click any tile to play in page.</p>
+        </div>
+      </div>
+      <div class="cat__grid cat__grid--video">
+        <article class="vcard" data-type="video" data-id="ljG_S3EqO7M">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/ljG_S3EqO7M/hqdefault.jpg" alt="MUBI Fest VFX" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+            <span class="vcard__badge">VFX</span>
+          </div>
+          <h4>MUBI Fest 2026 · VFX</h4>
+          <p>VFX elements, lower thirds, stingers and motion graphics created for MUBI Fest 2026.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="29V90TP_1t4">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/29V90TP_1t4/hqdefault.jpg" alt="Life & editing reel" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Life in Frames</h4>
+          <p>A personal reel showing day to day life paired with editing &amp; storytelling skills.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="ZxX1x4e2YJU">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/ZxX1x4e2YJU/hqdefault.jpg" alt="VFX reel" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+            <span class="vcard__badge">VFX</span>
+          </div>
+          <h4>VFX in After Effects</h4>
+          <p>Visual effects breakdown showcasing compositing and motion in After Effects.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="BhuchHQlAtY">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/BhuchHQlAtY/hqdefault.jpg" alt="Toronto reel" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>A Day in Toronto</h4>
+          <p>Toronto travel piece using typography &amp; masking to layer place and motion.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="N1iYB3HWpcU">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/N1iYB3HWpcU/hqdefault.jpg" alt="Kinetic typography" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Fight Club, Kinetic Type</h4>
+          <p>Motion design piece animating an iconic Fight Club monologue as kinetic typography.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="deQknav971k">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/deQknav971k/hqdefault.jpg" alt="Givenchy" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Givenchy · Product Spot</h4>
+          <p>Brand promo highlighting Givenchy products with elevated edit pacing &amp; mood.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="47jIuVQjwU8">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/47jIuVQjwU8/hqdefault.jpg" alt="Solsip ad" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Solsip · Beverage Ad</h4>
+          <p>Brand ad for Solsip drink, advanced editing, transitions and product styling.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="vzu93GcutBI">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/vzu93GcutBI/hqdefault.jpg" alt="Demo Reel" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Demo Reel</h4>
+          <p>A short demo reel summarising recent work across edit, motion &amp; design.</p>
+        </article>
+
+        <article class="vcard" data-type="video" data-id="42j0uEBeUPQ">
+          <div class="vcard__thumb">
+            <img src="https://img.youtube.com/vi/42j0uEBeUPQ/hqdefault.jpg" alt="Rlense intro" loading="lazy" />
+            <span class="play"><i class="bi bi-play-fill"></i></span>
+          </div>
+          <h4>Rlense · Channel Intro</h4>
+          <p>Intro film for my YouTube channel Rlense, introducing me and the channel's vision.</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- UI / UX -->
+    <div class="cat">
+      <div class="cat__head">
+        <span class="cat__num">03</span>
+        <div>
+          <h3 class="cat__title">UI / UX Design</h3>
+          <p class="cat__desc">Product thinking, flows and interface design for digital experiences.</p>
+        </div>
+      </div>
+      <div class="cat__grid">
+        <!-- Too Good To Go redesign, featured -->
+        <article class="card card--feature" data-type="uiux"
+                 data-proto="https://rupalilohat8595-coder.github.io/Toogoodtogo/"
+                 data-pdf="assets/tgtg.pdf"
+                 data-title="Too Good To Go, App Redesign">
+          <div class="card__thumb" data-thumb-site="https://rupalilohat8595-coder.github.io/Toogoodtogo/"><i class="bi bi-bag-heart-fill"></i><span class="card__tag card__tag--live">Live Prototype</span></div>
+          <div class="card__body">
+            <h4>Too Good To Go · Redesign</h4>
+            <p>A UI/UX redesign of the Too Good To Go app with reworked features. Includes an interactive prototype and a full case study.</p>
+            <div class="card__actions">
+              <span class="card__open card__open--proto">Open prototype <i class="bi bi-box-arrow-up-right"></i></span>
+              <span class="card__open card__open--pdf">Case study <i class="bi bi-file-earmark-pdf"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="pdf" data-src="assets/final_ui_ux.pdf" data-title="Naturcycle, UI/UX Case Study">
+          <div class="card__thumb" data-thumb-pdf="assets/final_ui_ux.pdf"><i class="bi bi-phone"></i><span class="card__tag">UI/UX</span></div>
+          <div class="card__body">
+            <h4>Naturcycle App</h4>
+            <p>End to end UI/UX case study for a skincare brand, research, wireframes and visual design.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="pdf" data-src="assets/Pawtection_Presentation_final.pdf" data-title="Pawtection, Animal Rescue App">
+          <div class="card__thumb" data-thumb-pdf="assets/Pawtection_Presentation_final.pdf"><i class="bi bi-heart-pulse-fill"></i><span class="card__tag">UI/UX</span></div>
+          <div class="card__body">
+            <h4>Pawtection App</h4>
+            <p>Animal rescue app, flows for reporting incidents, filing cases and contacting nearby shelters.</p>
+            <span class="card__open">Open case <i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- WEBSITES -->
+    <div class="cat">
+      <div class="cat__head">
+        <span class="cat__num">04</span>
+        <div>
+          <h3 class="cat__title">Websites</h3>
+          <p class="cat__desc">Live websites I've designed and built, click to open the live site.</p>
+        </div>
+      </div>
+      <div class="cat__grid">
+        <article class="card card--feature" data-type="website" data-url="https://rupalilohat8595-coder.github.io/rlense/" data-title="Rlense, Photography Brand Website">
+          <div class="card__thumb" data-thumb-site="https://rupalilohat8595-coder.github.io/rlense/"><i class="bi bi-globe2"></i><span class="card__tag card__tag--live">Live Site</span></div>
+          <div class="card__body">
+            <h4>Rlense · Brand Website</h4>
+            <p>My photography brand website, where people can share and post their own stories. Designed and built end to end.</p>
+            <span class="card__open">Visit live site <i class="bi bi-box-arrow-up-right"></i></span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- GRAPHIC DESIGN -->
+    <div class="cat">
+      <div class="cat__head">
+        <span class="cat__num">05</span>
+        <div>
+          <h3 class="cat__title">Graphic Design</h3>
+          <p class="cat__desc">Editorial and music covers, click a collage to expand and open any file.</p>
+        </div>
+      </div>
+
+      <!-- Magazine -->
+      <div class="subcat">
+        <h4 class="subcat__title"><span class="eb-dots"></span> Editorial · Magazine</h4>
+        <div class="cat__grid">
+          <article class="card" data-type="pdf" data-src="assets/Post malone_magazine.pdf" data-title="Post Malone, Magazine Feature">
+            <div class="card__thumb" data-thumb-pdf="assets/Post malone_magazine.pdf"><i class="bi bi-music-note-beamed"></i><span class="card__tag">Editorial</span></div>
+            <div class="card__body">
+              <h4>Post Malone · Magazine</h4>
+              <p>An editorial magazine spread designed around musician Post Malone, typography, grid &amp; image led layouts.</p>
+              <span class="card__open">Open spread <i class="bi bi-arrow-up-right"></i></span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Music cover collage -->
+      <div class="subcat">
+        <h4 class="subcat__title"><span class="eb-dots"></span> Poster Design · Music Covers</h4>
+        <p class="subcat__desc">Lyric posters, album covers and a vinyl jacket template.</p>
+
+        <div class="collage collage--music" data-collage="music">
+          <div class="collage__tile"><span>Lyrics Poster</span></div>
+          <div class="collage__tile collage__tile--big"><span>Spotify Cover</span></div>
+          <div class="collage__tile"><span>Music Poster</span></div>
+          <div class="collage__overlay">
+            <i class="bi bi-vinyl-fill"></i>
+            <span>Open Music Cover Series</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="skills">
+    <div class="section__head">
+      <p class="section__eyebrow"><span class="eb-dots"></span> My Toolkit</p>
+      <h2 class="section__title">Software I Work <span class="accent">With Daily</span></h2>
+      <p class="section__lead">From edit suites to design systems, these are the tools I shape ideas with.</p>
+    </div>
+
+    <div class="skills__cloud">
+      <div class="skill-pill" style="--d:0s">
+        <div class="skill-pill__icon" style="background:#9999ff"><span>Pr</span></div>
+        <span>Premiere Pro</span>
+      </div>
+      <div class="skill-pill" style="--d:.4s">
+        <div class="skill-pill__icon" style="background:#cf96fd"><span>Ae</span></div>
+        <span>After Effects</span>
+      </div>
+      <div class="skill-pill" style="--d:.8s">
+        <div class="skill-pill__icon" style="background:#f5792a;color:#fff"><span>Bl</span></div>
+        <span>Blender</span>
+      </div>
+      <div class="skill-pill" style="--d:1.2s">
+        <div class="skill-pill__icon" style="background:#31a8ff;color:#001e36"><span>Ps</span></div>
+        <span>Photoshop</span>
+      </div>
+      <div class="skill-pill" style="--d:.2s">
+        <div class="skill-pill__icon" style="background:#ff9a00;color:#330000"><span>Ai</span></div>
+        <span>Illustrator</span>
+      </div>
+      <div class="skill-pill" style="--d:.6s">
+        <div class="skill-pill__icon" style="background:#fb4c8b;color:#fff"><span>Id</span></div>
+        <span>InDesign</span>
+      </div>
+      <div class="skill-pill" style="--d:1s">
+        <div class="skill-pill__icon" style="background:#00c4cc;color:#fff"><span>Cv</span></div>
+        <span>Canva</span>
+      </div>
+      <div class="skill-pill" style="--d:1.4s">
+        <div class="skill-pill__icon" style="background:#0acf83;color:#fff"><span>Fg</span></div>
+        <span>Figma</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="contact">
+    <div class="contact__inner">
+      <p class="section__eyebrow"><span class="eb-dots"></span> Contact</p>
+      <h2 class="contact__title">Let's Create<br/>Something <span class="accent">Memorable</span></h2>
+      <p class="contact__lead">Open to freelance, collaborations and full time roles in design, motion and content.</p>
+
+      <div class="contact__cards">
+        <a class="contact-card" href="mailto:rupalilohat8595@gmail.com">
+          <i class="bi bi-envelope-fill"></i>
+          <div>
+            <span>Email</span>
+            <strong>rupalilohat8595@gmail.com</strong>
+          </div>
+        </a>
+        <a class="contact-card" href="tel:+14374497570">
+          <i class="bi bi-telephone-fill"></i>
+          <div>
+            <span>Phone</span>
+            <strong>+1 437 449 7570</strong>
+          </div>
+        </a>
+        <a class="contact-card" href="assets/resume.pdf" data-resume>
+          <i class="bi bi-file-earmark-text-fill"></i>
+          <div>
+            <span>Resume</span>
+            <strong>Download / View</strong>
+          </div>
+        </a>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/rupali_lohat/?locale=fr_CA&hl=el" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i><span>Instagram</span></a>
+        <a href="https://www.imdb.com/name/nm13742709/" target="_blank" rel="noopener" aria-label="IMDb"><i class="bi bi-film"></i><span>IMDb</span></a>
+        <a href="https://www.linkedin.com/in/rupali-lohat-0b0694242/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
+        <a href="https://www.youtube.com/@Rupali_Lohat" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i><span>YouTube</span></a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>© <span id="yr"></span> Rupali Lohat, All rights reserved.</span>
+      <span class="footer__made">Designed &amp; built by Rupali Lohat</span>
+    </footer>
+  </section>
+
+  <!-- ===================== MODAL ===================== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <div class="modal__title" id="modalTitle"></div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- PDF.js for generating real PDF thumbnails -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
